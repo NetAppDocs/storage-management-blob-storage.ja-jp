@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-view-azure-blob-storage.html 
 keywords: blob storage, blob system, azure blob storage accounts, azure blob working environment 
-summary: Azure にコンソール エージェントをインストールすると、 NetAppコンソールは、コンソール エージェントがインストールされている Azure サブスクリプションに存在する Azure ストレージ アカウントに関する情報を自動的に検出できるようになります。 
+summary: Azure にコンソール エージェントをインストールすると、 NetApp Consoleは、コンソール エージェントがインストールされている Azure サブスクリプションに存在する Azure ストレージ アカウントに関する情報を自動的に検出できるようになります。 
 ---
 = Azure Blob ストレージ アカウントを表示する
 :hardbreaks:
@@ -14,9 +14,9 @@ summary: Azure にコンソール エージェントをインストールする�
 
 
 [role="lead"]
-Azure にコンソール エージェントをインストールすると、 NetAppコンソールは、コンソール エージェントがインストールされている Azure サブスクリプションに存在する Azure ストレージ アカウントに関する情報を自動的に検出できるようになります。この情報を表示できるように、Azure Blob システムがシステム ページに追加されます。
+Azure にコンソール エージェントをインストールすると、 NetApp Consoleは、コンソール エージェントがインストールされている Azure サブスクリプションに存在する Azure ストレージ アカウントに関する情報を自動的に検出できるようになります。この情報を表示できるように、Azure Blob システムがシステム ページに追加されます。
 
-場所、リソース グループ、使用済み容量など、Azure ストレージ アカウントの詳細を確認できます。これらのアカウントは、 NetApp Backup and Recovery、 NetApp Copy and Sync、 NetApp Cloud Tiering からの操作の宛先として使用できます。
+場所、リソース グループ、使用済み容量など、Azure ストレージ アカウントの詳細を確認できます。これらのアカウントは、 NetApp Backup and Recovery、 NetApp Copy and Sync、およびNetApp Cloud Tieringからの操作の宛先として使用できます。
 
 .手順
 . https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["コンソールエージェントをインストールする"^]Azure Blob ストレージ アカウントを表示する Azure アカウントで。
@@ -27,7 +27,7 @@ Azure にコンソール エージェントをインストールすると、 Net
 +
 image:screenshot-azure-blob-we.png["Azure Blob Storage システムのスクリーンショット。"]
 
-. システムを選択します。Azure BlobストレージでNetAppデータサービスを有効にする場合は、右側のペインからアクションを選択します。
+. システムを選択します。  Azure BlobストレージでNetAppデータサービスを有効にする場合は、右側のペインからアクションを選択します。
 +
 link:task-blob-enable-data-services.html["利用可能なデータ サービスを確認し、Azure Blob Storage アカウントでそれらを使用する方法を学習します。"] 。
 

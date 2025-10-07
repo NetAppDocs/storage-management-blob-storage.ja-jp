@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-add-blob-storage.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, add storage accounts, netapp console, system 
-summary: Azure Blob Storage システムがNetAppコンソールのシステム ページで使用可能になったら、コンソールから直接追加のストレージ アカウントを追加できます。 
+summary: Azure Blob Storage システムがNetApp Consoleのシステム ページで使用可能になったら、コンソールから直接追加のストレージ アカウントを追加できます。 
 ---
-= NetAppコンソールで Azure Blob ストレージ アカウントを追加する
+= NetApp Consoleで Azure Blob ストレージ アカウントを追加する
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: Azure Blob Storage システムがNetAppコンソールのシステム 
 
 
 [role="lead"]
-Azure Blob Storage システムがNetAppコンソールのシステム ページで使用可能になったら、コンソールから直接追加のストレージ アカウントを追加できます。
+Azure Blob Storage システムがNetApp Consoleのシステム ページで使用可能になったら、コンソールから直接追加のストレージ アカウントを追加できます。
 
 .手順
 . [システム] ページで、Azure Blob Storage システムを選択し、その概要ページを表示します。
@@ -78,13 +78,13 @@ https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage
 タグは、リソースをグループ化してアプリケーション、環境、リージョン、クラウド プロバイダーなどを識別するために使用できるメタデータです。ストレージ アカウントにタグを追加すると、オブジェクトがストレージ アカウントに追加されたときにタグがオブジェクトに適用されます。
 
 +
-コンソールによって作成された新しいストレージ アカウントでは、タグはデフォルトで無効になっています。 https://learn.microsoft.com/en-us/azure/storage/blobs/storage-manage-find-blobs["タグ付けの詳細"^] 。
+コンソールによって作成された新しいストレージ アカウントでは、タグはデフォルトで無効になっています。 https://learn.microsoft.com/en-us/azure/storage/blobs/storage-manage-find-blobs["タグ付けについて詳しくはこちら"^] 。
 
 . [暗号化] セクションで、ストレージ アカウント内のデータへのアクセスを保護するために使用するデータ暗号化の種類を選択します。
 +
 [cols="25,75"]
 |===
-| データ暗号化タイプ | 説明 
+| データ暗号化の種類 | 説明 
 
 
 | Microsoft 管理キー | デフォルトでは、データの暗号化には Microsoft が管理する暗号化キーが使用されます。 

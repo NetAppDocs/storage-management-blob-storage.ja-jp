@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: task-blob-enable-data-services.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
-summary: NetAppコンソールで Azure Blob ストレージ アカウントを検出したら、バックアップ、階層化、およびデータ同期にNetAppデータ サービスを使用できます。 
+summary: NetApp Consoleで Azure Blob ストレージ アカウントを検出したら、バックアップ、階層化、およびデータ同期にNetAppデータ サービスを使用できます。 
 ---
 = Azure Blob ストレージでNetAppデータ サービスを使用する
 :hardbreaks:
@@ -14,7 +14,7 @@ summary: NetAppコンソールで Azure Blob ストレージ アカウントを�
 
 
 [role="lead"]
-NetAppコンソールで Azure Blob ストレージ アカウントを検出したら、バックアップ、階層化、およびデータ同期にNetAppデータ サービスを使用できます。
+NetApp Consoleで Azure Blob ストレージ アカウントを検出したら、バックアップ、階層化、およびデータ同期にNetAppデータ サービスを使用できます。
 
 * * NetApp Backup and Recovery* を使用して、オンプレミスのONTAPおよびCloud Volumes ONTAPシステムから Azure Blob ストレージにデータをバックアップします。
 +
@@ -38,6 +38,6 @@ https://docs.netapp.com/us-en/data-services-cloud-tiering/task-tiering-onprem-az
 また、Azure Blob ストレージ システムを選択し、[サービス] パネルから [コピーと同期] を選択して、Azure Blob ストレージ アカウントとの間でデータを同期することもできます。
 
 +
-https://docs.netapp.com/us-en/data-services-copy-sync/concept-cloud-sync.html["コピーと同期について詳しくはこちら"^] 。
+https://docs.netapp.com/us-en/data-services-copy-sync/concept-cloud-sync.html["コピーと同期について詳しく見る"^] 。
 
 

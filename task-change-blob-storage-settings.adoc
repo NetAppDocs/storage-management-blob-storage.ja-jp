@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-change-blob-storage-settings.html 
 keywords: blob storage, blob working environment, azure blob storage accounts, azure blob working environment, system 
-summary: Azure Blob Storage システムがシステム ページで使用できるようになると、 NetAppコンソールから一部のストレージ アカウントのプロパティを直接変更できます。 
+summary: Azure Blob Storage システムがシステム ページで使用できるようになると、 NetApp Consoleから一部のストレージ アカウントのプロパティを直接変更できます。 
 ---
-= NetAppコンソールで Azure Blob ストレージ アカウント設定を変更する
+= NetApp Consoleで Azure Blob ストレージ アカウント設定を変更する
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,7 +14,7 @@ summary: Azure Blob Storage システムがシステム ページで使用でき
 
 
 [role="lead"]
-Azure Blob Storage システムがシステム ページで使用できるようになると、 NetAppコンソールから一部のストレージ アカウントのプロパティを直接変更できます。
+Azure Blob Storage システムがシステム ページで使用できるようになると、 NetApp Consoleから一部のストレージ アカウントのプロパティを直接変更できます。
 
 ストレージ アカウント名、Azure リージョン、またはストレージのパフォーマンスの種類は変更できないことに注意してください。
 
@@ -69,7 +69,7 @@ _Encryption_ セクションでは、ストレージ アカウント内のデー
 
 [cols="25,75"]
 |===
-| データ暗号化タイプ | 説明 
+| データ暗号化の種類 | 説明 
 
 
 | Microsoft 管理キー | デフォルトでは、データの暗号化には Microsoft が管理する暗号化キーが使用されます。 

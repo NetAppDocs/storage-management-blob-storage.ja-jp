@@ -1,10 +1,10 @@
 ---
 indexpage:
   title: Azure Blob ストレージのドキュメント
-  summary: NetAppコンソールで Azure Blob ストレージの使用を開始します。
+  summary: NetApp Consoleを使用して Azure Blob ストレージの使用を開始します。
   keywords: bluexp, documentation, storage, storage management, azure blob, netapp
     console
-  lead: NetAppコンソールで Azure Blob ストレージの使用を開始します。
+  lead: NetApp Consoleを使用して Azure Blob ストレージの使用を開始します。
   tiles:
   - title: 始めましょう
     links:
@@ -24,9 +24,9 @@ indexpage:
       url: https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-introduction
   - title: ブログとコミュニティ
     links:
-    - title: NetAppコンソール
+    - title: NetApp Console
       url: https://www.netapp.com/console
-    - title: NetAppデータサービス
+    - title: NetApp Data Services
       url: https://www.netapp.com/data-services/
     - title: NetAppコミュニティ
       url: https://community.netapp.com/
