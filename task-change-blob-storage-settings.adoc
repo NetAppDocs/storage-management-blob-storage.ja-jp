@@ -31,6 +31,7 @@ image:screenshot-edit-azure-blob-storage.png["コンソールからストレー�
 
 
 
+[[change-the-project-details]]
 == プロジェクトの詳細を変更する
 
 _プロジェクトの詳細_ セクションでは、ストレージ アカウントのサブスクリプションとリソース グループを変更できます。
@@ -53,6 +54,7 @@ https://learn.microsoft.com/en-us/azure/azure-resource-manager/management/manage
 
 
 
+[[add-or-change-tags-for-objects-in-the-storage-account]]
 == ストレージ アカウント内のオブジェクトのタグを追加または変更する
 
 _タグ_ セクションでは、最大 10 個のタグ キー/値のペアを追加したり、タグ キー/値のペアを変更または削除したりできます。タグは、オブジェクトがストレージ アカウントに追加されたときに適用されます。さらにタグを追加する場合は、「*新しいタグを追加*」を選択します。
@@ -63,6 +65,7 @@ https://learn.microsoft.com/en-us/azure/storage/blobs/storage-manage-find-blobs[
 
 
 
+[[change-the-encryption-setting]]
 == 暗号化設定を変更する
 
 _Encryption_ セクションでは、ストレージ アカウント内のデータへのアクセスを保護するために使用するデータ暗号化の種類を変更できます。
